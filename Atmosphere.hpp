@@ -197,7 +197,7 @@ public:
 
 	void ProcessInput() {
 		SDL_Event event;
-		fe::SDLWindow *window = (fe::SDLWindow*)this->window.get();
+		fe::SDLWindow *window = GetWindow<fe::SDLWindow>();
 
 		window->UpdateJoysticks();
 
