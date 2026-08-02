@@ -78,6 +78,10 @@ target_link_libraries(Atmosphere PRIVATE
 	# Jolt::Jolt
 )
 
+target_precompile_headers(Atmosphere PRIVATE
+	"$<$<COMPILE_LANGUAGE:CXX>:${ENGINE_DIR}/src/Engine/pch.hpp>"
+)
+
 if(NOT WIN32 AND NOT EMSCRIPTEN)
 find_package(PkgConfig REQUIRED)
 pkg_check_modules(PIPEWIRE REQUIRED libpipewire-0.3)
