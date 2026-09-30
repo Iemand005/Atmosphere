@@ -97,8 +97,6 @@ endif()
 set_property(TARGET Atmosphere PROPERTY VS_DEBUGGER_WORKING_DIRECTORY ${CMAKE_CURRENT_BINARY_DIR})
 	
 if(MSVC)
-	target_compile_options(Atmosphere PRIVATE $<$<CONFIG:Debug>:/Zi>)
-
 	target_link_options(Atmosphere PRIVATE $<$<CONFIG:Debug>:/DEBUG>)
 
 	add_compile_options(/RTC1)
