@@ -62,7 +62,7 @@ public:
 		SetClearColor(0.05f, 0.05f, 0.15f);
 
 		// fe::SDLWindow win = (fe::SDLWindow)window;
-		auto win = GetWindow<fe::SDLWindow>();
+		auto win = getWindow<fe::SDLWindow>();
 
 		joysticks = win->GetJoysticks();
 
@@ -197,7 +197,7 @@ public:
 
 	void ProcessInput() {
 		SDL_Event event;
-		fe::SDLWindow *window = GetWindow<fe::SDLWindow>();
+		fe::SDLWindow *window = getWindow<fe::SDLWindow>();
 
 		window->UpdateJoysticks();
 
@@ -255,7 +255,7 @@ public:
 	}
 
 	void Run() {
-		auto window = this->GetWindow<fe::SDLWindow>();
+		auto window = this->getWindow<fe::SDLWindow>();
 		window->Show();
 		window->DisableVSync();
 
@@ -266,7 +266,7 @@ public:
 		camera->yaw = 90.0f;
 		camera->UpdateDirection();
 
-		while (!window->ShouldClose()) {
+		while (!window->shouldClose()) {
 
 			ProcessInput();
 
