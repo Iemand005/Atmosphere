@@ -18,4 +18,4 @@ fenix_configure_game_target(Atmosphere
 )
 
 fenix_copy_resources_post_build(Atmosphere)
-fenix_compile_shaders(Atmosphere DEFINES -DFE_VULKAN TARGET_NAME SPIRV_Shaders)
+# fenix_compile_shaders(Atmosphere DEFINES -DFE_VULKAN TARGET_NAME SPIRV_Shaders)
